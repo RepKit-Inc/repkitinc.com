@@ -344,6 +344,7 @@
 
         /* ---------- films ---------- */
         .films { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .films.one { grid-template-columns: minmax(0, 720px); }
         .film { display: flex; align-items: center; gap: 28px; background: var(--s1); border-radius: var(--r); padding: 28px; border: 0; cursor: pointer; text-align: left; width: 100%;
             transition: background 0.2s ease, transform 0.3s var(--ease); }
         .film:hover { background: var(--s2); transform: translateY(-2px); }
@@ -867,15 +868,11 @@
     <!-- ================= FILMS ================= -->
     <section id="films">
         <div class="wrap">
-            <div class="sec-head rv"><h2>Watch the films.</h2></div>
-            <div class="films">
+            <div class="sec-head rv"><h2>Watch the film.</h2></div>
+            <div class="films one">
                 <button class="film wide rv" data-film="/assets/film-introducing.mp4" data-poster="/assets/film-introducing-poster.jpg" data-wide>
                     <span class="thumb"><img src="/assets/film-introducing-poster.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 14 14"><use href="#i-play"/></svg></span></span>
                     <span class="meta"><b>Introducing RepKit</b><span class="d">Your whole sales day in one app, built for the rep.</span><span class="dur">57 sec</span></span>
-                </button>
-                <button class="film wide rv" data-film="/assets/film-ten-minutes.mp4" data-poster="/assets/film-ten-minutes-poster.jpg" data-wide>
-                    <span class="thumb"><img src="/assets/film-ten-minutes-poster.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 14 14"><use href="#i-play"/></svg></span></span>
-                    <span class="meta"><b>Ten Minutes Before</b><span class="d">The ten minutes before a meeting, and what RepKit does with them.</span><span class="dur">55 sec</span></span>
                 </button>
             </div>
         </div>
