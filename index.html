@@ -349,6 +349,7 @@
         .film:hover { background: var(--s2); transform: translateY(-2px); }
         .film .thumb { position: relative; flex: 0 0 132px; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: #000; }
         .film .thumb img { width: 100%; height: 100%; object-fit: cover; }
+        .film.wide .thumb { flex-basis: 236px; aspect-ratio: 16 / 9; }
         .film .thumb::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,0.25); }
         .film .play { position: absolute; z-index: 2; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 50%; background: var(--red); display: grid; place-items: center; }
         .film .play svg { width: 18px; height: 18px; fill: #fff; margin-left: 3px; }
@@ -399,6 +400,7 @@
         dialog.film-sheet .sheet-in { max-width: 520px; padding: 20px; background: transparent; margin: 24px auto; }
         dialog.film-sheet video { width: 100%; max-height: calc(100dvh - 90px); border-radius: 22px; background: #000; }
         dialog.film-sheet .x { margin: 0 0 12px 0; }
+        dialog.film-sheet.wide .sheet-in { max-width: min(1120px, 100%); }
 
         /* ---------- small screens ---------- */
         @media (max-width: 900px) {
@@ -446,6 +448,7 @@
             .sheet-in { margin: 12px; }
             .film { gap: 18px; padding: 18px; }
             .film .thumb { flex-basis: 96px; }
+            .film.wide .thumb { flex-basis: 150px; }
             .film .meta b { font-size: 21px; }
             .closer { padding: 110px 0 96px; }
             .footer .wrap { flex-direction: column; text-align: center; }
@@ -870,9 +873,9 @@
                     <span class="thumb"><img src="/assets/launch-poster.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 14 14"><use href="#i-play"/></svg></span></span>
                     <span class="meta"><b>The Launch Film</b><span class="d">Why we built a sales tool for the rep, and everything in it.</span><span class="dur">1 min 33 sec</span></span>
                 </button>
-                <button class="film rv" data-film="/assets/demo1.mp4" data-poster="/assets/demo1-poster.jpg">
-                    <span class="thumb"><img src="/assets/demo1-poster.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 14 14"><use href="#i-play"/></svg></span></span>
-                    <span class="meta"><b>Product Demo: Meeting Prep</b><span class="d">One meeting, start to finish, with a call sheet.</span><span class="dur">52 sec</span></span>
+                <button class="film wide rv" data-film="/assets/film-ten-minutes.mp4" data-poster="/assets/film-ten-minutes-poster.jpg" data-wide>
+                    <span class="thumb"><img src="/assets/film-ten-minutes-poster.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 14 14"><use href="#i-play"/></svg></span></span>
+                    <span class="meta"><b>Ten Minutes Before</b><span class="d">The ten minutes before a meeting, and what RepKit does with them.</span><span class="dur">55 sec</span></span>
                 </button>
             </div>
         </div>
@@ -1323,6 +1326,7 @@
             b.addEventListener("click", function () {
                 filmVideo.poster = b.getAttribute("data-poster") || "";
                 filmVideo.src = b.getAttribute("data-film");
+                film.classList.toggle("wide", b.hasAttribute("data-wide"));   // a 16:9 film gets a wider player
                 open(film);
                 var p = filmVideo.play(); if (p && p.catch) p.catch(function () {});
             });
