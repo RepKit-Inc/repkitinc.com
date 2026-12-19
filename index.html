@@ -204,6 +204,7 @@
         .mem-chip:nth-child(2) { margin-left: 7%; } .mem-chip:nth-child(3) { margin-left: 2%; }
         .mem-chip:nth-child(4) { margin-left: 9%; } .mem-chip:nth-child(5) { margin-left: 4%; }
         .mem-out { color: var(--tx3); font-size: 15px; font-weight: 600; margin: 6px 0 0 4%; opacity: 0; transition: opacity 0.7s ease; }
+        .mem-chip.lesson { background: #24161A; border-color: rgba(244, 67, 78, 0.55); margin-top: 6px; }
         .hl-slide.on .mem-chip { opacity: 1; transform: none; }
         .hl-slide.on .mem-chip:nth-child(1) { transition-delay: 0.3s; } .hl-slide.on .mem-chip:nth-child(2) { transition-delay: 1s; }
         .hl-slide.on .mem-chip:nth-child(3) { transition-delay: 1.7s; } .hl-slide.on .mem-chip:nth-child(4) { transition-delay: 2.4s; }
@@ -594,6 +595,15 @@
             <article class="hl-slide" data-dwell="12">
                 <div class="hl-cap"><p><span class="tag">Get better every day <i>Following</i></span>Follow the people you learn from. <span>What they said this week, in their exact words.</span></p></div>
                 <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/following.jpg" src="/assets/clips/following.mp4"></video></div>
+            </article>
+            <article class="hl-slide" data-dwell="10">
+                <div class="hl-cap"><p><span class="tag">Get better every day <i>Daily Lesson</i></span>A lesson from your own quotes. <span>One you can use on a call today.</span></p></div>
+                <div class="hl-media mem" aria-label="Example of a lesson built from saved quotes">
+                    <div class="mem-chip"><small>Saved quote</small>The first answer is rarely the real one.</div>
+                    <div class="mem-chip"><small>Saved quote</small>Find the cost of doing nothing before you pitch.</div>
+                    <div class="mem-chip"><small>Saved quote</small>Ask what happens if nothing changes.</div>
+                    <div class="mem-chip lesson"><small>Today's discovery lesson</small>On your next call, ask what happens if nothing changes. Then wait for the second answer.</div>
+                </div>
             </article>
             <article class="hl-slide wide" data-dwell="17.5" data-dwell-narrow="11.5">
                 <div class="hl-cap"><p><span class="tag">Own your career <i>Pipeline &amp; Commission</i></span>See what every deal pays you. <span>Move a deal to Won and watch your commission move with it.</span></p></div>
