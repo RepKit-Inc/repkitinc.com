@@ -253,6 +253,7 @@
         .hl-cap p { color: #fff; font-weight: 600; font-size: clamp(23px, 3vw, 40px); line-height: 1.14; letter-spacing: -0.025em; text-wrap: balance; }
         .hl-cap p span { color: var(--tx3); }
         .hl-cap .tag { display: block; color: var(--red); font-size: 15px; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 14px; }
+        .hl-cap .tag i { font-style: normal; font-weight: 500; color: var(--tx3); margin-left: 8px; white-space: nowrap; }
         .hl-media { align-self: start; justify-self: center; width: min(310px, 74%); margin-top: clamp(28px, 4vw, 52px); }
         .hl-slide.wide { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
         .hl-slide.wide .hl-cap { padding-bottom: 0; align-self: start; }
@@ -454,6 +455,7 @@
             .mem-chip { padding: 10px 14px 11px; }
             .mem-chip:nth-child(5) { display: none; }
             .hl-slide .on-wide { display: none; } .hl-slide .on-narrow { display: block; }
+            .hl-cap .tag i { display: block; margin: 3px 0 0; }
             .hl-slide.wide .hl-media { width: min(230px, 62%); margin-top: 26px; }
             .tile.has-peek { min-height: 0; padding-bottom: 0; }
             .tile.has-peek .txt { max-width: none; }
@@ -567,11 +569,11 @@
         </div>
         <div class="hl-track" tabindex="0" aria-label="Highlights">
             <article class="hl-slide on" data-dwell="18">
-                <div class="hl-cap"><p><span class="tag">Meeting Prep</span>Never show up cold again. <span>One tap builds your meeting prep for the account in front of you.</span></p></div>
+                <div class="hl-cap"><p><span class="tag">Win the meeting <i>Meeting Prep</i></span>Never show up cold again. <span>One tap builds your meeting prep for the account in front of you.</span></p></div>
                 <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/callsheet.jpg" src="/assets/clips/callsheet.mp4"></video></div>
             </article>
             <article class="hl-slide" data-dwell="10">
-                <div class="hl-cap"><p><span class="tag">Memory</span>It learns how you work. <span>Every call sheet fits you better than the last.</span></p></div>
+                <div class="hl-cap"><p><span class="tag">Win the meeting <i>Memory</i></span>It learns how you work. <span>Every call sheet fits you better than the last.</span></p></div>
                 <div class="hl-media mem" aria-label="Examples of what RepKit remembers">
                     <div class="mem-chip"><small>What you sell</small>Supplier-management software for aerospace and defense</div>
                     <div class="mem-chip"><small>Who buys</small>VP Supply Chain or Director of Procurement</div>
@@ -581,34 +583,34 @@
                     <p class="mem-out">All of it goes into your next call sheet.</p>
                 </div>
             </article>
-            <article class="hl-slide" data-dwell="18.5">
-                <div class="hl-cap"><p><span class="tag">RepKit Agent</span>No manual data entry. <span>Ask the Agent and it's done, anywhere in the app.</span></p></div>
-                <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/agent.jpg" src="/assets/clips/agent.mp4"></video></div>
+            <article class="hl-slide" data-dwell="11.5">
+                <div class="hl-cap"><p><span class="tag">Win the meeting <i>Targeting</i></span>Your accounts and industries, watched for you. <span>What changed, why it matters, how to use it.</span></p></div>
+                <div class="hl-media phone"><video muted playsinline preload="none" poster="/assets/clips/targeting.jpg" src="/assets/clips/targeting.mp4"></video></div>
+            </article>
+            <article class="hl-slide" data-dwell="16.5">
+                <div class="hl-cap"><p><span class="tag">Get better every day <i>Daily Habits &amp; To-Dos</i></span>Get a little better every day. <span>Three habits and a plan for the day.</span></p></div>
+                <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/habits-day.jpg" src="/assets/clips/habits-day.mp4"></video></div>
+            </article>
+            <article class="hl-slide" data-dwell="12">
+                <div class="hl-cap"><p><span class="tag">Get better every day <i>Following</i></span>Follow the people you learn from. <span>What they said this week, in their exact words.</span></p></div>
+                <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/following.jpg" src="/assets/clips/following.mp4"></video></div>
             </article>
             <article class="hl-slide wide" data-dwell="17.5" data-dwell-narrow="11.5">
-                <div class="hl-cap"><p><span class="tag">Pipeline &amp; Commission</span>See what every deal pays you. <span>Move a deal to Won and watch your commission move with it.</span></p></div>
+                <div class="hl-cap"><p><span class="tag">Own your career <i>Pipeline &amp; Commission</i></span>See what every deal pays you. <span>Move a deal to Won and watch your commission move with it.</span></p></div>
                 <div class="hl-media browser on-wide"><video muted playsinline preload="none" poster="/assets/clips/web-pipeline.jpg" src="/assets/clips/web-pipeline.mp4"></video></div>
                 <div class="hl-media phone shot on-narrow"><video muted playsinline preload="none" poster="/assets/clips/pipeline-won.jpg" src="/assets/clips/pipeline-won.mp4"></video></div>
             </article>
             <article class="hl-slide" data-dwell="11.5">
-                <div class="hl-cap"><p><span class="tag">Targeting</span>Your accounts and industries, watched for you. <span>What changed, why it matters, how to use it.</span></p></div>
-                <div class="hl-media phone"><video muted playsinline preload="none" poster="/assets/clips/targeting.jpg" src="/assets/clips/targeting.mp4"></video></div>
-            </article>
-            <article class="hl-slide" data-dwell="12">
-                <div class="hl-cap"><p><span class="tag">Following</span>Follow the people you learn from. <span>What they said this week, in their exact words.</span></p></div>
-                <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/following.jpg" src="/assets/clips/following.mp4"></video></div>
-            </article>
-            <article class="hl-slide" data-dwell="11.5">
-                <div class="hl-cap"><p><span class="tag">Career Hub</span>Your whole career, one record. <span>Your numbers and wins, kept and ready for your next resume.</span></p></div>
+                <div class="hl-cap"><p><span class="tag">Own your career <i>Career Hub</i></span>Your whole career, one record. <span>Your numbers and wins, kept and ready for your next resume.</span></p></div>
                 <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/career-role.jpg" src="/assets/clips/career-role.mp4"></video></div>
             </article>
             <article class="hl-slide" data-dwell="14.5">
-                <div class="hl-cap"><p><span class="tag">Job Opportunities</span>Always be interviewing. <span>Curate a pipeline of job opportunities, with qualified roles found for you.</span></p></div>
+                <div class="hl-cap"><p><span class="tag">Own your career <i>Job Opportunities</i></span>Always be interviewing. <span>Curate a pipeline of job opportunities, with qualified roles found for you.</span></p></div>
                 <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/jobs.jpg" src="/assets/clips/jobs.mp4"></video></div>
             </article>
-            <article class="hl-slide" data-dwell="16.5">
-                <div class="hl-cap"><p><span class="tag">Daily Habits &amp; To-Dos</span>Get a little better every day. <span>Three habits and a plan for the day.</span></p></div>
-                <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/habits-day.jpg" src="/assets/clips/habits-day.mp4"></video></div>
+            <article class="hl-slide" data-dwell="18.5">
+                <div class="hl-cap"><p><span class="tag">Across the whole app <i>RepKit Agent</i></span>No manual data entry. <span>Ask the Agent and it's done, anywhere in the app.</span></p></div>
+                <div class="hl-media phone shot"><video muted playsinline preload="none" poster="/assets/clips/agent.jpg" src="/assets/clips/agent.mp4"></video></div>
             </article>
         </div>
         <div class="hl-nav">
@@ -1258,7 +1260,7 @@
             var d = document.createElement("button");
             d.className = "hl-dot" + (i === 0 ? " on" : "");
             d.setAttribute("role", "tab");
-            d.setAttribute("aria-label", ($(".tag", s) || {}).textContent || ("Highlight " + (i + 1)));
+            d.setAttribute("aria-label", ($(".tag i", s) || $(".tag", s) || {}).textContent || ("Highlight " + (i + 1)));
             // A slide that plays a different clip on phones can set its own time there.
             var narrow = window.matchMedia && window.matchMedia("(max-width: 760px)").matches;
             d.style.setProperty("--dwell", (parseFloat((narrow && s.getAttribute("data-dwell-narrow")) || s.getAttribute("data-dwell")) || 9) + "s");
