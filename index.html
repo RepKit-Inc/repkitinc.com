@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RepKit — The Productivity App for Sales Reps</title>
+    <title>RepKit: Built for the rep. Not the company.</title>
     <meta name="facebook-domain-verification" content="9wd9njmqxj21pghotsqwl3xvmiijqr" />
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18318992954"></script>
@@ -66,12 +66,12 @@
         !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
         twq('config','rdz1n');
     </script>
-    <meta name="description" content="The app for individual B2B sales reps. Call-sheet meeting prep, an Agent that logs your day, pipeline and commission, daily habits, account targeting and a career record that stays yours. Built for the rep, not the company.">
+    <meta name="description" content="The toolkit for B2B sales reps. Win the meeting, get better every day and own your career. Free to start.">
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-    <meta property="og:title" content="RepKit — The Sales Rep's Edge">
-    <meta property="og:description" content="Prep, track, target and grow — one app built for the rep, not the company. Free to start, no card.">
+    <meta property="og:title" content="RepKit: Built for the rep. Not the company.">
+    <meta property="og:description" content="The toolkit for B2B sales reps. Win the meeting, get better every day and own your career. Free to start.">
     <meta property="og:image" content="https://repkitapp.com/assets/favicon-1024.png">
     <meta property="og:url" content="https://repkitapp.com">
     <meta property="og:type" content="website">
@@ -107,6 +107,7 @@
         /* ---------- type ---------- */
         h1, h2, h3 { color: var(--tx); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance; }
         .eyebrow { color: var(--red); font-weight: 600; font-size: 17px; letter-spacing: -0.01em; margin-bottom: 14px; }
+        .eyebrow i { font-style: normal; font-weight: 500; color: var(--tx3); margin-left: 8px; white-space: nowrap; }
         .lead { font-size: clamp(18px, 1.7vw, 21px); line-height: 1.45; color: var(--tx2); max-width: 34em; text-wrap: pretty; }
         .pro-tag { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 2px 9px; border-radius: 999px;
             background: rgba(244,67,78,0.16); color: var(--red); font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
@@ -457,6 +458,8 @@
             .mem-chip:nth-child(5) { display: none; }
             .hl-slide .on-wide { display: none; } .hl-slide .on-narrow { display: block; }
             .hl-cap .tag i { display: block; margin: 3px 0 0; }
+            .eyebrow i { margin-left: 0; white-space: normal; }
+            .eyebrow i::before { content: "\A"; white-space: pre; }
             .hl-slide.wide .hl-media { width: min(230px, 62%); margin-top: 26px; }
             .tile.has-peek { min-height: 0; padding-bottom: 0; }
             .tile.has-peek .txt { max-width: none; }
@@ -521,11 +524,11 @@
                 <a href="#highlights">Highlights</a>
                 <a href="#prep">Prep</a>
                 <a href="#memory">Memory</a>
-                <a href="#agent">Agent</a>
-                <a href="#pipeline">Pipeline</a>
-                <a href="#habits">Habits</a>
                 <a href="#targeting">Targeting</a>
+                <a href="#habits">Habits</a>
+                <a href="#pipeline">Pipeline</a>
                 <a href="#career">Career</a>
+                <a href="#agent">Agent</a>
                 <a href="#pricing">Pricing</a>
             </nav>
             <div class="nav-right">
@@ -654,7 +657,7 @@
             <div class="chapter" id="prep">
                 <div class="stage rv">
                     <div class="copy">
-                        <p class="eyebrow">Meeting Prep</p>
+                        <p class="eyebrow">Win the meeting <i>Meeting Prep</i></p>
                         <h2>Never show up cold again.</h2>
                         <p class="lead">Tap once before a meeting. RepKit builds your call sheet: one page of prep for this account, shaped by what you sell and how you sell it.</p>
                         <button class="more" data-open="m-prep"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>What's on a call sheet</button>
@@ -673,7 +676,7 @@
             <div class="chapter" id="memory">
                 <div class="stage flip rv">
                     <div class="copy">
-                        <p class="eyebrow">Memory</p>
+                        <p class="eyebrow">Win the meeting <i>Memory</i></p>
                         <h2>It learns how you work.</h2>
                         <p class="lead">RepKit remembers what you sell, how you sell it and what you believe. Every prep and every answer gets more tailored to you.</p>
                         <button class="more" data-open="m-memory"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>What it remembers</button>
@@ -695,70 +698,11 @@
                 </div>
             </div>
 
-            <!-- AGENT -->
-            <div class="chapter" id="agent">
-                <div class="stage rv">
-                    <div class="copy">
-                        <p class="eyebrow">RepKit Agent</p>
-                        <h2>No manual data entry.</h2>
-                        <p class="lead">Ask the Agent and it's done, anywhere in the app. Say it, type it, or send a screenshot of your calendar.</p>
-                        <button class="more" data-open="m-agent"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>What the Agent can do</button>
-                    </div>
-                    <div class="media phone shot"><video data-auto muted playsinline loop preload="none" poster="/assets/clips/agent.jpg" src="/assets/clips/agent.mp4"></video></div>
-                    <button class="pp" data-state="playing" aria-label="Pause the video"><svg class="i-pause"><use href="#i-pause"/></svg><svg class="i-play"><use href="#i-play"/></svg></button>
-                </div>
-                <div class="minis">
-                    <div class="mini rv"><svg class="icon"><use href="#i-nokeys"/></svg><h3>Data entry is archaic</h3><p>Filling in one field at a time is how software used to work. Ask the Agent and it's logged.</p></div>
-                    <div class="mini rv"><svg class="icon"><use href="#i-mic"/></svg><h3>Say it or type it</h3><p>"Move Anduril to closing and add the pilot scope to today's to-dos." That is the whole entry.</p></div>
-                    <div class="mini rv"><svg class="icon"><use href="#i-check"/></svg><h3>Across the whole app</h3><p>Calls, notes, to-dos, habits, deals, job opps and watched accounts. One box does all of it.</p></div>
-                </div>
-            </div>
-
-            <!-- PIPELINE -->
-            <div class="chapter" id="pipeline">
-                <div class="stage wide rv">
-                    <div class="copy">
-                        <p class="eyebrow">Pipeline &amp; Commission <span class="pro-tag">Pro</span></p>
-                        <h2>See what every deal pays you.</h2>
-                        <p class="lead">Your pipeline, your quota and what each deal pays you, right on the deal. No dashboards for managers.</p>
-                        <button class="more" data-open="m-pipeline"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>How the pipeline works</button>
-                    </div>
-                    <!-- Desktop shows the web app; a phone-width screen shows the phone cut. -->
-                    <div class="media browser on-wide"><video data-auto muted playsinline loop preload="none" poster="/assets/clips/web-pipeline.jpg" src="/assets/clips/web-pipeline.mp4"></video></div>
-                    <div class="media phone shot on-narrow"><video data-auto muted playsinline loop preload="none" poster="/assets/clips/pipeline-won.jpg" src="/assets/clips/pipeline-won.mp4"></video></div>
-                    <button class="pp" data-state="playing" aria-label="Pause the video"><svg class="i-pause"><use href="#i-pause"/></svg><svg class="i-play"><use href="#i-play"/></svg></button>
-                </div>
-                <div class="minis">
-                    <div class="mini rv"><svg class="icon"><use href="#i-coin"/></svg><h3>Commission, deal by deal</h3><p>Set your rate. Every deal shows what it is worth to you.</p></div>
-                    <div class="mini rv"><svg class="icon"><use href="#i-bars"/></svg><h3>Private quota and forecast</h3><p>Keeps you organized and honest. Closed, forecast and the gap to quota, with nothing to fluff.</p></div>
-                    <div class="mini rv"><svg class="icon"><use href="#i-mail"/></svg><h3>Weekly recap</h3><p>Where your pipeline stands, sent to you every week.</p></div>
-                </div>
-            </div>
-
-            <!-- HABITS -->
-            <div class="chapter" id="habits">
-                <div class="stage flip rv">
-                    <div class="copy">
-                        <p class="eyebrow">Daily Habits &amp; To-Dos</p>
-                        <h2>Get a little better every day.</h2>
-                        <p class="lead">Three habits to tick and a plan for the day. What's written down gets remembered. And done.</p>
-                        <button class="more" data-open="m-habits"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>How habits and to-dos work</button>
-                    </div>
-                    <div class="media phone shot"><video data-auto muted playsinline loop preload="none" poster="/assets/clips/habits-day.jpg" src="/assets/clips/habits-day.mp4"></video></div>
-                    <button class="pp" data-state="playing" aria-label="Pause the video"><svg class="i-pause"><use href="#i-pause"/></svg><svg class="i-play"><use href="#i-play"/></svg></button>
-                </div>
-                <div class="minis">
-                    <div class="mini rv"><svg class="icon"><use href="#i-list"/></svg><h3>Three habits</h3><p>Few enough to keep. You choose what they are.</p></div>
-                    <div class="mini rv"><svg class="icon"><use href="#i-doc"/></svg><h3>Plan your day</h3><p>Write the day's to-dos down. Swipe one away when it's done and work your way down the list.</p></div>
-                    <div class="mini rv"><svg class="icon"><use href="#i-cal"/></svg><h3>One calendar</h3><p>See your habit tracking for the month in one look, and hold yourself accountable.</p></div>
-                </div>
-            </div>
-
             <!-- TARGETING -->
             <div class="chapter" id="targeting">
                 <div class="stage rv">
                     <div class="copy">
-                        <p class="eyebrow">Targeting &amp; Following <span class="pro-tag">Pro</span></p>
+                        <p class="eyebrow">Win the meeting <i>Targeting &amp; Following</i> <span class="pro-tag">Pro</span></p>
                         <h2 class="long">Your accounts, industries and people, watched for you.</h2>
                         <p class="lead">Name the companies and industries you sell to, and the people you learn from. Every week RepKit brings you what changed and what they said. Top performers know what's going on at their accounts and industries. Now you do too.</p>
                         <button class="more" data-open="m-targeting"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>What you can watch and follow</button>
@@ -776,11 +720,51 @@
                 </div>
             </div>
 
+            <!-- HABITS -->
+            <div class="chapter" id="habits">
+                <div class="stage flip rv">
+                    <div class="copy">
+                        <p class="eyebrow">Get better every day <i>Daily Habits &amp; To-Dos</i></p>
+                        <h2>Get a little better every day.</h2>
+                        <p class="lead">Three habits to tick and a plan for the day. What's written down gets remembered. And done.</p>
+                        <button class="more" data-open="m-habits"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>How habits and to-dos work</button>
+                    </div>
+                    <div class="media phone shot"><video data-auto muted playsinline loop preload="none" poster="/assets/clips/habits-day.jpg" src="/assets/clips/habits-day.mp4"></video></div>
+                    <button class="pp" data-state="playing" aria-label="Pause the video"><svg class="i-pause"><use href="#i-pause"/></svg><svg class="i-play"><use href="#i-play"/></svg></button>
+                </div>
+                <div class="minis">
+                    <div class="mini rv"><svg class="icon"><use href="#i-list"/></svg><h3>Three habits</h3><p>Few enough to keep. You choose what they are.</p></div>
+                    <div class="mini rv"><svg class="icon"><use href="#i-doc"/></svg><h3>Plan your day</h3><p>Write the day's to-dos down. Swipe one away when it's done and work your way down the list.</p></div>
+                    <div class="mini rv"><svg class="icon"><use href="#i-cal"/></svg><h3>One calendar</h3><p>See your habit tracking for the month in one look, and hold yourself accountable.</p></div>
+                </div>
+            </div>
+
+            <!-- PIPELINE -->
+            <div class="chapter" id="pipeline">
+                <div class="stage wide rv">
+                    <div class="copy">
+                        <p class="eyebrow">Own your career <i>Pipeline &amp; Commission</i> <span class="pro-tag">Pro</span></p>
+                        <h2>See what every deal pays you.</h2>
+                        <p class="lead">Your pipeline, your quota and what each deal pays you, right on the deal. No dashboards for managers.</p>
+                        <button class="more" data-open="m-pipeline"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>How the pipeline works</button>
+                    </div>
+                    <!-- Desktop shows the web app; a phone-width screen shows the phone cut. -->
+                    <div class="media browser on-wide"><video data-auto muted playsinline loop preload="none" poster="/assets/clips/web-pipeline.jpg" src="/assets/clips/web-pipeline.mp4"></video></div>
+                    <div class="media phone shot on-narrow"><video data-auto muted playsinline loop preload="none" poster="/assets/clips/pipeline-won.jpg" src="/assets/clips/pipeline-won.mp4"></video></div>
+                    <button class="pp" data-state="playing" aria-label="Pause the video"><svg class="i-pause"><use href="#i-pause"/></svg><svg class="i-play"><use href="#i-play"/></svg></button>
+                </div>
+                <div class="minis">
+                    <div class="mini rv"><svg class="icon"><use href="#i-coin"/></svg><h3>Commission, deal by deal</h3><p>Set your rate. Every deal shows what it is worth to you.</p></div>
+                    <div class="mini rv"><svg class="icon"><use href="#i-bars"/></svg><h3>Private quota and forecast</h3><p>Keeps you organized and honest. Closed, forecast and the gap to quota, with nothing to fluff.</p></div>
+                    <div class="mini rv"><svg class="icon"><use href="#i-mail"/></svg><h3>Weekly recap</h3><p>Where your pipeline stands, sent to you every week.</p></div>
+                </div>
+            </div>
+
             <!-- CAREER (job experience + job opportunities together) -->
             <div class="chapter" id="career">
                 <div class="stage flip rv">
                     <div class="copy">
-                        <p class="eyebrow">Career Hub</p>
+                        <p class="eyebrow">Own your career <i>Career Hub</i></p>
                         <h2>Your whole career in one place.</h2>
                         <p class="lead">Every role, number and win, ready for your next resume. Plus a curated pipeline of job opportunities. Always be interviewing.</p>
                         <div class="mores">
@@ -797,6 +781,25 @@
                     <div class="mini rv"><svg class="icon"><use href="#i-trend"/></svg><h3>Job experience</h3><p>Every role and every win. The numbers a recruiter asks for.</p></div>
                     <div class="mini rv"><svg class="icon"><use href="#i-brief"/></svg><h3>Job opportunities pipeline</h3><p>Take control of your career. Curate a pipeline of job opportunities and track each one like a deal: serious, promising, exploratory.</p></div>
                     <div class="mini rv"><svg class="icon"><use href="#i-search"/></svg><h3>Find roles</h3><p>Job hunting is slow and frustrating. Let RepKit do the hard work: qualified open roles at companies that sell to your buyers, matched to your level.</p></div>
+                </div>
+            </div>
+
+            <!-- AGENT -->
+            <div class="chapter" id="agent">
+                <div class="stage rv">
+                    <div class="copy">
+                        <p class="eyebrow">Across the whole app <i>RepKit Agent</i></p>
+                        <h2>No manual data entry.</h2>
+                        <p class="lead">Ask the Agent and it's done, anywhere in the app. Say it, type it, or send a screenshot of your calendar.</p>
+                        <button class="more" data-open="m-agent"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>What the Agent can do</button>
+                    </div>
+                    <div class="media phone shot"><video data-auto muted playsinline loop preload="none" poster="/assets/clips/agent.jpg" src="/assets/clips/agent.mp4"></video></div>
+                    <button class="pp" data-state="playing" aria-label="Pause the video"><svg class="i-pause"><use href="#i-pause"/></svg><svg class="i-play"><use href="#i-play"/></svg></button>
+                </div>
+                <div class="minis">
+                    <div class="mini rv"><svg class="icon"><use href="#i-nokeys"/></svg><h3>Manual data entry is archaic</h3><p>Filling in one field at a time is how software used to work. Ask the Agent and it's logged.</p></div>
+                    <div class="mini rv"><svg class="icon"><use href="#i-mic"/></svg><h3>Say it or type it</h3><p>"Move Anduril to closing and add the pilot scope to today's to-dos." That is the whole entry.</p></div>
+                    <div class="mini rv"><svg class="icon"><use href="#i-check"/></svg><h3>Across the whole app</h3><p>Calls, notes, to-dos, habits, deals, job opps and watched accounts. One box does all of it.</p></div>
                 </div>
             </div>
 
@@ -871,7 +874,7 @@
                         <li>Pipeline &amp; commission tracking</li>
                         <li>Full AI prep, tools &amp; chat usage</li>
                         <li>Targeting &amp; Following: weekly briefs on your accounts and the people you learn from</li>
-                        <li>Unlimited memory that tailors every prep, call over call</li>
+                        <li>Memory that tailors every prep, call over call</li>
                         <li>Monday recap of your week and pipeline</li>
                     </ul>
                 </div>
@@ -995,7 +998,7 @@
                 <div class="card"><p><b>Call over call.</b> What happened last time shows up in your next prep.</p></div>
                 <div class="card full"><p><b>Tailored, not generic.</b> The same question gets a different answer for you than for the rep down the hall.</p></div>
             </div>
-            <p class="foot">Unlimited memory is part of Pro.</p>
+            <p class="foot">Full memory is part of Pro.</p>
         </div>
     </dialog>
 
@@ -1010,7 +1013,7 @@
                 <div class="card"><p><b>Say it or type it.</b> "Move Anduril to closing and add the pilot scope to today's to-dos." Done.</p></div>
                 <div class="card"><p><b>Anywhere in the app.</b> Log a call, add notes, tick a habit, update a deal, set your quota, track a job opp, watch an account, save a quote.</p></div>
                 <div class="card"><p><b>It looks things up.</b> Ask it to research a company or pull the latest brief on an account you watch.</p></div>
-                <div class="card full"><p><b>Data entry is archaic.</b> Filling out every page by hand, creating, updating and deleting one field at a time, is how software used to work. Let the Agent do it.</p></div>
+                <div class="card full"><p><b>Manual data entry is archaic.</b> Filling out every page by hand, creating, updating and deleting one field at a time, is how software used to work. Let the Agent do it.</p></div>
                 <div class="card full"><p><b>You confirm.</b> It shows what it is about to log. One tap saves it.</p></div>
             </div>
             <p class="foot">The free plan includes AI chat to try. Pro unlocks full use.</p>
