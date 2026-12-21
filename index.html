@@ -330,6 +330,8 @@
         .hint-chips { display: flex; flex-direction: column; gap: 10px; margin-top: 28px; }
         .hint-chip { background: #1F2128; border: 1px solid #2A2B35; border-radius: 14px; padding: 12px 16px 13px; color: #fff; font-weight: 600; font-size: 15px; line-height: 1.3; letter-spacing: -0.01em; }
         .hint-chip small { display: block; color: var(--red); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; }
+        .tile.in .hint-chip { animation: mem1 11s var(--ease) infinite both; }
+        .tile.in .hint-chip:nth-child(2) { animation-name: mem3; } .tile.in .hint-chip:nth-child(3) { animation-name: mem5; }
         .tile.qod img { width: 100%; height: auto; margin-top: 30px; border-radius: 3.4% / 7.8%; box-shadow: 0 24px 60px rgba(0,0,0,0.5), 0 0 60px rgba(244,67,78,0.10); }
         .tile.qod { background: radial-gradient(100% 100% at 100% 100%, rgba(244,67,78,0.16), rgba(21,22,28,0) 70%), var(--s1); }
 
@@ -483,7 +485,7 @@
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
             .js .rv { opacity: 1; transform: none; transition: none; }
-            .mem-chip, .mem-out, .stage.in .mem-chip, .stage.in .mem-out { opacity: 1; transform: none; transition: none; animation: none; }
+            .mem-chip, .mem-out, .stage.in .mem-chip, .stage.in .mem-out, .tile.in .hint-chip { opacity: 1; transform: none; transition: none; animation: none; }
             dialog.sheet[open] .sheet-in { animation: none; }
         }
     </style>
@@ -717,8 +719,8 @@
                 </div>
                 <div class="minis">
                     <div class="mini rv"><svg class="icon"><use href="#i-target"/></svg><h3>Target accounts</h3><p>A weekly brief on each company you watch: what changed, why it matters, and how to use it on a call.</p></div>
-                    <div class="mini rv"><svg class="icon"><use href="#i-building"/></svg><h3>Industries too</h3><p>Watch a whole industry, not only named accounts.</p></div>
-                    <div class="mini rv"><svg class="icon"><use href="#i-doc"/></svg><h3>On the web too</h3><p>Read the full briefs at your desk.</p></div>
+                    <div class="mini rv"><svg class="icon"><use href="#i-building"/></svg><h3>Whole industries</h3><p>Watch an industry, not only named accounts.</p></div>
+                    <div class="mini rv"><svg class="icon"><use href="#i-doc"/></svg><h3>Read the source</h3><p>Every update links to the full article.</p></div>
                 </div>
             </div>
 
@@ -767,13 +769,14 @@
                         <p class="eyebrow">Get better every day <i>Philosophy</i></p>
                         <h2 class="long">Everything you've learned about selling, in one place.</h2>
                         <p class="lead">Frameworks, quotes and lessons worth keeping. A new insight gets applied, not forgotten.</p>
+                        <button class="more" data-open="m-philosophy"><i><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></i>How Philosophy works</button>
                     </div>
                     <div class="media phone"><video data-auto muted playsinline loop preload="none" poster="/assets/clips/philosophy.jpg" src="/assets/clips/philosophy.mp4"></video></div>
                     <button class="pp" data-state="playing" aria-label="Pause the video"><svg class="i-pause"><use href="#i-pause"/></svg><svg class="i-play"><use href="#i-play"/></svg></button>
                 </div>
                 <div class="minis">
                     <div class="mini rv"><svg class="icon"><use href="#i-list"/></svg><h3>Sorted by stage</h3><p>Prospecting, discovery, demo and closing. You find the line when you need it.</p></div>
-                    <div class="mini rv"><svg class="icon"><use href="#i-doc"/></svg><h3>Yours to shape</h3><p>Add your own lines, edit them, and archive the ones you've outgrown.</p></div>
+                    <div class="mini rv"><svg class="icon"><use href="#i-doc"/></svg><h3>In your meeting prep</h3><p>Your discovery quotes show up on a discovery meeting. Your closing quotes on a close.</p></div>
                     <div class="mini rv"><svg class="icon"><use href="#i-trend"/></svg><h3>A lesson back</h3><p>RepKit turns your saved quotes into a lesson you can use on your calls.</p></div>
                 </div>
             </div>
@@ -858,8 +861,8 @@
                 </div>
                 <div class="tile t5 rv">
                     <p class="eyebrow">Lessons &amp; alerts</p>
-                    <h3>One thing worth doing today.</h3>
-                    <p>A lesson from your own quotes, a meeting with no prep, a role that fits you. One at a time, waiting when you open the app.</p>
+                    <h3>Small nudges that keep you sharp.</h3>
+                    <p>A lesson from your own quotes. A meeting that still needs prep. A role that fits you.</p>
                     <div class="hint-chips" aria-label="Examples of the hints RepKit shows">
                         <div class="hint-chip"><small>Lesson</small>A discovery lesson from your own quotes</div>
                         <div class="hint-chip"><small>Meeting prep</small>Your Anduril meeting has no prep yet</div>
@@ -1097,6 +1100,23 @@
         </div>
     </dialog>
 
+    <dialog class="sheet" id="m-philosophy" aria-labelledby="m-philosophy-h">
+        <div class="sheet-in">
+            <button class="x" aria-label="Close"><svg viewBox="0 0 24 24"><use href="#i-x"/></svg></button>
+            <p class="eyebrow">Philosophy</p>
+            <h2 id="m-philosophy-h">What you've learned, where you'll use it.</h2>
+            <p class="lead">Save the lines that make you better. RepKit brings them back when they matter.</p>
+            <div class="cards">
+                <div class="card tall"><p><b>Sorted by stage.</b> Prospecting, discovery, demo and closing. You find the line when you need it.</p><div class="phone shot"><img src="/assets/shots/philosophy.jpg" alt="The Philosophy library in RepKit" loading="lazy"></div></div>
+                <div class="card"><p><b>In your meeting prep.</b> Open a discovery meeting and your discovery quotes are there. Same for a demo or a close.</p></div>
+                <div class="card"><p><b>A lesson back.</b> RepKit turns your saved quotes into a lesson you can use on your calls.</p></div>
+                <div class="card"><p><b>Quote of the day.</b> One line from your own library, every morning.</p></div>
+                <div class="card full"><p><b>Yours to shape.</b> Add your own lines, save them from the people you follow, and archive the ones you've outgrown.</p></div>
+            </div>
+            <p class="foot">Philosophy is free.</p>
+        </div>
+    </dialog>
+
     <dialog class="sheet" id="m-targeting" aria-labelledby="m-targeting-h">
         <div class="sheet-in">
             <button class="x" aria-label="Close"><svg viewBox="0 0 24 24"><use href="#i-x"/></svg></button>
@@ -1105,8 +1125,10 @@
             <p class="lead">A short list of accounts and industries. A fresh read on each of them every week, so you stay on the cutting edge.</p>
             <div class="cards">
                 <div class="card"><p><b>Target accounts.</b> A weekly brief on each company you watch: what changed, why it matters, and how to use it on a call.</p></div>
-                <div class="card"><p><b>Industries too.</b> Watch a whole industry, not only named accounts.</p></div>
-                <div class="card full"><p><b>On the web too.</b> Read the full briefs at your desk.</p><div class="browser" style="aspect-ratio:1600/824"><img src="/assets/features/targeting-web.jpg" alt="Targeting &amp; Following in the RepKit web app" loading="lazy"></div></div>
+                <div class="card"><p><b>Whole industries.</b> Watch an industry, not only named accounts.</p></div>
+                <div class="card"><p><b>Read the source.</b> Every update links to the full article.</p></div>
+                <div class="card"><p><b>Written for what you sell.</b> Each brief says why the news matters to you.</p></div>
+                <div class="card full"><p><b>At your desk.</b> Read the full briefs in your browser.</p><div class="browser" style="aspect-ratio:1600/824"><img src="/assets/features/targeting-web.jpg" alt="Targeting &amp; Following in the RepKit web app" loading="lazy"></div></div>
             </div>
             <p class="foot">Targeting is part of Pro. 7-day free trial.</p>
         </div>
@@ -1122,7 +1144,7 @@
                 <div class="card tall"><p><b>Follow people.</b> Pick your favorite sales influencers. Every week you get what they said, in their exact words. Skills are what grow a career, and this is how you keep building yours.</p><div class="phone shot"><img src="/assets/shots/following-quotes.jpg" alt="What a followed voice said this week, in RepKit" loading="lazy"></div></div>
                 <div class="card"><p><b>Save the line.</b> One tap sends a quote to your Philosophy library, so you don't forget it and you actually apply it to your work.</p></div>
                 <div class="card"><p><b>Fresh every week.</b> A new read on everyone you follow, every week.</p></div>
-                <div class="card"><p><b>On the web too.</b> Read what they said at your desk.</p></div>
+                <div class="card"><p><b>At your desk.</b> Read what they said in your browser.</p></div>
             </div>
             <p class="foot">Following is part of Pro. 7-day free trial.</p>
         </div>
