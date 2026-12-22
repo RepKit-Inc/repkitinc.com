@@ -156,6 +156,22 @@
         .hero .cta { margin-top: 32px; }
         .fine { margin-top: 14px; font-size: 14px; color: var(--tx3); }
         .hero + section { padding-top: 84px; }
+        /* Hero motion. Once on load: each line rises in. Then it keeps going: a light crosses the
+           wordmark every few seconds and the red glow behind it drifts and breathes. */
+        @keyframes heroUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+        @keyframes heroSheen { 0% { background-position: 170% 0, 0 0; } 30%, 100% { background-position: -70% 0, 0 0; } }
+        @keyframes heroGlow { from { opacity: 0.5; transform: translateX(-8%) scaleY(1); } to { opacity: 1; transform: translateX(8%) scaleY(1.22); } }
+        .hero { overflow-x: clip; }
+        .js .hero .wordmark, .js .hero .slogan, .js .hero .lead, .js .hero .cta { animation: heroUp 1.1s var(--ease) both; }
+        .js .hero .wordmark {
+            background: linear-gradient(105deg, rgba(255,255,255,0) 40%, rgba(255,255,255,0.75) 50%, rgba(255,255,255,0) 60%) 170% 0 / 240% 100% no-repeat,
+                linear-gradient(95deg, #F4434E 0%, #D4404A 38%, #8A3D45 78%, #6F343A 100%);
+            -webkit-background-clip: text; background-clip: text;
+            animation: heroUp 1.1s var(--ease) both, heroSheen 5s 1s ease-in-out infinite both; }
+        .js .hero .slogan { animation-delay: 0.22s; }
+        .js .hero .lead { animation-delay: 0.44s; }
+        .js .hero .cta { animation-delay: 0.66s; }
+        .js .hero::before { transform-origin: 50% 0; animation: heroGlow 5.5s ease-in-out infinite alternate; }
 
         /* play / pause, shared by every autoplaying clip */
         .pp { position: absolute; z-index: 3; width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer;
@@ -491,6 +507,7 @@
             .footer-right { justify-content: center; }
         }
         @media (prefers-reduced-motion: reduce) {
+            .js .hero .wordmark, .js .hero .slogan, .js .hero .lead, .js .hero .cta, .js .hero::before { animation: none; }
             html { scroll-behavior: auto; }
             .js .rv { opacity: 1; transform: none; transition: none; }
             .mem-chip, .mem-out, .stage.in .mem-chip, .stage.in .mem-out, .tile.in .hint-chip { opacity: 1; transform: none; transition: none; animation: none; }
