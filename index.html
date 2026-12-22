@@ -137,7 +137,9 @@
         .nav-right { margin-left: auto; display: flex; align-items: center; gap: 18px; font-size: 14px; }
         .nav-right .login { color: var(--tx2); }
         .nav-right .login:hover { color: #fff; }
-        .nav-links { gap: 22px; }
+        /* Five links sit in the middle of the bar, on the same centre line as the hero title. */
+        .nav .wrap { position: relative; }
+        .nav-links { gap: 28px; position: absolute; left: 50%; transform: translateX(-50%); margin-left: 0; white-space: nowrap; }
         @media (max-width: 1080px) { .nav-links { display: none; } }
 
         /* ---------- hero ---------- */
